@@ -1,0 +1,47 @@
+# Environment and secrets
+.env*
+*.env*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Agent orchestrator — runtime state
+code/state/sessions/*
+code/state/artifacts/*
+code/state/index.faiss
+code/state/index_ids.json
+code/state/memory.json
+code/logs/*
+code/usage.json
+code/sandbox/*
+code/__pycache__/
+
+# LLM gateway — runtime state
+llm_gatewayV9/state/*
+llm_gatewayV9/logs/*
+llm_gatewayV9/usage.json
+llm_gatewayV9/sandbox/*
+llm_gatewayV9/*.db
+llm_gatewayV9/__pycache__/
+
+# Root-level logs and generated media
+logs/*
+demo*
+thumbnail*
+
+# Local notes and transcripts (not part of the codebase)
+assignment*
+Transcript*
